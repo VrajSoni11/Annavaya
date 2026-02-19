@@ -1,0 +1,4 @@
+Google Maps Integration - Visual pickup/delivery routes ------ WILL TRY MY BEST TO DO IT
+Image Upload - Cloudinary for food photos ---------- MUST NEED TO DO IT
+Real-time Chat - Socket.io for donor-recipient communication ------- WILL TRY  TO DO IT
+Analytics Dashboard - Charts and graphs ------- MUST NEED TO DO IT
